@@ -1,5 +1,6 @@
 # TDAQ Project Bi-weekly Meeting Minutes
 
+### [[2025-Jan-09]]
 ### [[2024-Dec-12]]
 ### [[2024-Nov-14]]
 ### [[2024-Oct-17]]
