@@ -1,1 +1,1 @@
-* [11-Feb-2025 DAQ Integration Bi-weekly Meeting Minutes](https://github.com/Mu2e/otsdaq_mu2e/wiki/11-Feb-2025-DAQ-Integration-Bi%E2%80%90weekly-Meeting-Minutes)
+* [2025 Feb 11 DAQ Integration Bi weekly Meeting Minutes](https://github.com/Mu2e/otsdaq_mu2e/wiki/2025-Feb-11-DAQ-Integration-Bi%E2%80%90weekly-Meeting-Minutes)
