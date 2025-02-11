@@ -19,7 +19,7 @@ Each subsystem's representative will be asked to give a brief (e.g., 5-minute) u
 At this meeting, the TDAQ Project team will present open requests/issues and their priorities/progress.
 
 
--- TDAQ (Eric) [github.com/Mu2e/projects/6/views/1](http://github.com/Mu2e/projects/6/views/1)
+-- TDAQ (Eric) [https://github.com/orgs/Mu2e/projects/6](https://github.com/orgs/Mu2e/projects/6)
 Note: on Pull Requests please pick an Assignee (who is responsible for doing the work) and a Reviewer ( who is going to check the work, or do a test, or assign someone to do a test).
 Recommend review/test approach is to switch to branch and test in a development area - if need help, TDAQ team can help setup a test area.
 If there is an error, the Pull Request might not show up in Projects->TDAQ Issues (on right pane), Eric will debug.
