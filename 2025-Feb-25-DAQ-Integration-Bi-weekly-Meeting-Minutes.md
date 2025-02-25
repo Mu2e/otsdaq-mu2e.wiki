@@ -49,6 +49,7 @@ At this meeting, the TDAQ Project team will present open requests/issues and the
 
 
 -- artdaq (Eric) - Few bugs identified in GR4, will work to make new release, tag of everything (CMake changes). Started purchase process for 2 new servers (looking like 6 month lead time).
+TDAQ Issue Tracker: https://github.com/orgs/Mu2e/projects/6/views/1
 
 
 --  Muon Beamline - Received first 5 feedthroughs, 1 has an issue. 6th feedthrough shipped.
