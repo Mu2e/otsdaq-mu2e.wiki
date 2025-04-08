@@ -1,4 +1,4 @@
-h1. Meeting Agenda
+# Meeting Agenda
 
 Please come to the DAQ Integration meeting if your subsystem needs support from the TDAQ Project team toward a KPP deliverable. This could be support on otsdaq/artdaq, ROC firmware, DTC, CFO, timing, optical fibers, DCS/EPICS, etc..
 
@@ -15,5 +15,5 @@ At this meeting, the TDAQ Project team will present open requests/issues and the
 
 This DAQ Integration meeting is intended to be different from the Monday DAQ Ops meeting which focuses beyond the KPP on Global Run coordination, general detector status, long-term Mu2e software management, Trigger, DQM, and Analysis.
 
-h1. Notes
+# Notes
 
