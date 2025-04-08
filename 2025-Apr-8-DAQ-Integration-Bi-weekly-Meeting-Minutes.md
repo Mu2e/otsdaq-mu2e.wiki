@@ -17,3 +17,14 @@ This DAQ Integration meeting is intended to be different from the Monday DAQ Ops
 
 # Notes
 
+* CRV (Simon): Second DTC installed in mu2edaq08 at Wideband. FEB2 can now be tested. FEB1 taking data in KPP configuration. Help needed with Iterator to run sequence of runs.
+* Tracker (Pasha): Identified issue with data corruption, most likely in Tracker ROC firmware. Need help with jumps in time offset between DTCs when they lose CFO connection (not necessarily Tracker-specific, may need standalone debugging). **Timing stability test stand in DAQ room; those DTCs may be currently being used for trigger testing.**
+* Calorimeter (Luca): @Fermi, Disk 1 is powered, starting to power Disk 0. Should just be a repeat of what was done for previous disk. May need expert support with quick turnaround due to visit. Would like to have TDAQ time next week once hardware work is completed.
+* ExtMon (Andrei): Make sure communications with DAQ room are established. Removed fibers from existing pipe (full of water). Alex and Joe and Ryan are determining length of cables. Will re-use old conduits, test fibers.
+* STM (George): (not present)
+
+* DCS (Antonio): Nothing specific to report, will work with Luca
+* DQM (Kamal): Starting work on system, getting in touch with people
+* Operations (Yongyi): Nothing to report
+* DAQ (Andrew): Nothing to report
+
