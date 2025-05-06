@@ -21,10 +21,10 @@ At this meeting, the TDAQ Project team will present open requests/issues and the
 
 -- TDAQ Issues [github.com/Mu2e/projects/6/views/1](http://github.com/Mu2e/projects/6/views/1)
 -- TDAQ Action Items:
-Work with Calo team week of May 12 (programming over fiber!)
- May 27-30 is final disk commissioning.
-Repeat sync injection tests with respect to loopback with Tracker ROCs at HEERC
-Work with CRV team end of June
+* Work with Calo team week of May 12 (programming over fiber!)
+> - May 27-30 is final disk commissioning.
+* Repeat sync injection tests with respect to loopback with Tracker ROCs at HEERC
+* Work with CRV team end of June
 
 
 -- Fibers:
