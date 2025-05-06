@@ -48,10 +48,12 @@ Work with CRV team end of June
 
 
 -- CRV (Simon)
-Wideband: Sam switched slow controls back on
-Wideband: Sam and Merrill are working on setting up an alarm server for Wideband (might need help from Glenn)
-Sam and Ralf are taking data in the KPP-config, testing "CRV pass1", Ralf working on "calibration chain"
-to us, the timing of when the CRV modules for KPP will be moved to the Mu2e building is really unclear. Maybe we could just schedule a “CRV focus week” for the end of June-ish and we either work on the setup at Mu2e if we moved by then and otherwise we fall back to the setup at Wideband?
+* Wideband: Sam switched slow controls back on
+* Wideband: Sam and Merrill are working on setting up an alarm server for Wideband (might need help from Glenn)
+* Sam and Ralf are taking data in the KPP-config, testing "CRV pass1", Ralf working on "calibration chain"
+* we started to work on VST for FEB-II
+* to us, the timing of when the CRV modules for KPP will be moved to the Mu2e building is really unclear. Maybe we could just schedule a “CRV focus week” for the end of June-ish and we either work on the setup at Mu2e if we moved by then and otherwise we fall back to the setup at Wideband?
+
  - Open Issues:
  - New Issues:
  - Feature Requests:
