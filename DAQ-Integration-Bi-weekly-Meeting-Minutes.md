@@ -1,3 +1,4 @@
+* [[2025 Jun 03 DAQ Integration Bi-weekly Meeting Minutes]]
 * [[2025 May 20 DAQ Integration Bi-weekly Meeting Minutes]]
 * [[2025 May 06 DAQ Integration Bi-weekly Meeting Minutes]]
 * [[2025 Apr 22 DAQ Integration Bi-weekly Meeting Minutes]]
