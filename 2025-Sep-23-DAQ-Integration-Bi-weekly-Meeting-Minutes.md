@@ -20,6 +20,7 @@ At this meeting, the TDAQ Project team will present open requests/issues and the
 
 -- TDAQ Action Items:
 - Continue work on sync studies at HEERC with CRV and Calo teams (see Simon's DAQ Ops slides). Would be good to get 2 Tracker ROCs involved.
+- Finalize subsystem feedthrough selection.
  
 
 -- TDAQ (Eric/Alex/Ryan) -- Alex says channel 6 and 12 large variations should be ignored - the device is contaminated. The channels should be considered good.
