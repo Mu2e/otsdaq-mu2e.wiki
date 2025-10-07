@@ -83,3 +83,12 @@ Would like to add metrics for more visibility
 
 
 -- TDAQ Action Items:
+-- TDAQ Action Items:
+> * Deepen understanding of cooling issues at MC-2 DAQ room.
+> * Help Tracker program DTCs (complete)
+> * Provide Tracker with 30 6” fibers
+> * Help Calo take artdaq data at HEERC
+> * Support CRV MC-2 commissioning (no immediate request)
+> * Help STM review TCP Board Reader code
+> * Help STM with mongodb setup at MC-2
+
