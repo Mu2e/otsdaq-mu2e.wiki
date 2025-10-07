@@ -23,7 +23,7 @@ At this meeting, the TDAQ Project team will present open requests/issues and the
  - Open Issues: Potential cooling issues being identified in the DAQ room. Calo-11 is not staying on because of DTC overtemp. G-2 nodes are hotter than Mu2e purchased nodes.
  - Open Feature Requests:
  - Open Documentation Requests:
-<img width="1264" height="800" alt="image" src="https://github.com/user-attachments/assets/d2f3cb32-fcab-4ef3-9cf9-e554bc8ec6e4" />
+<img width="1264" alt="image" src="https://github.com/user-attachments/assets/d2f3cb32-fcab-4ef3-9cf9-e554bc8ec6e4" />
 
 
 
