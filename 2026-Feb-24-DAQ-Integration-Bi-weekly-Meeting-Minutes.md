@@ -6,4 +6,4 @@
 * DONE -- Help STM with mongodb setup at MC-2
 *  SLAM could get started at HEERC with ExtMon node.
 
-- only Integration team in attendance.
+-- only Integration team in attendance.
