@@ -1,0 +1,141 @@
+<div style="font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);"><br></div><div style="font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);"><br></div><hr style="display: inline-block; width: 98%;"><div id="divRplyFwdMsg"><div style="direction: ltr; font-family: Calibri, sans-serif; font-size: 11pt; color: rgb(0, 0, 0);"><b>From:</b>&nbsp;Zoom &lt;no-reply@zoom.us&gt;<br><b>Sent:</b>&nbsp;Tuesday, March 10, 2026 9:10 AM<br><b>To:</b>&nbsp;Ryan Rivera &lt;rrivera@fnal.gov&gt;<br><b>Subject:</b>&nbsp;Meeting assets for Ryan Rivera's Personal Meeting Room are ready!</div><div style="direction: ltr;">&nbsp;</div></div><div style="background-color: rgb(247, 249, 250); margin: 0px;"><div>
+Meeting assets for Ryan Rivera's Personal Meeting Room are ready!Meeting summaryKey takeawaysPixel interface board network issue identified as a device configuration problem with GBN settings, not urgentFiber extension monitor installation planned after control group completes cable workREC monitoring system smoke detectors may have been replaced; temperature monitoring functionality needs verificationTemperature detector green board shows signs of potential damage or contaminationSTM rack protection and final rack configuration status needs clarification from the STM teamDiscussed topicsPixel Interface Board Network Connectivity IssueAndrei provided an update on the pixel interface board dropping over the network. Eric's suggestion helped identify the root cause as a device configuration issue rather than a network problem.
+
+* Andrei: The board loses its static IP when the network cable is disconnected and doesn't recover when reconnected; this is a GBN configuration issue on the board that needs to be resolvedRyan: Offered Ron's assistance if needed to troubleshoot the IP address problemAndrei: Confirmed it's not super urgent and will investigate himself first; wants to verify software version before attempting fixesConclusionIssue confirmed as device-side software configuration problemAndrei will continue investigating independently unless assistance is neededFiber Extension Monitor InstallationAndrei discussed plans to relocate fibers for the extension monitor, similar to work done with Joe and Alex last year.
+* Andrei: Plans to pull fibers once the control group completes their cable workRyan: Confirmed Joe and Alex should be available to assist with the installationConclusionFiber installation will proceed after control group finishes cable workJoe and Alex will be available to support the installationComputer Equipment InstallationBrief discussion about Andrei's computer currently stored in Ryan's office.
+* Ryan: Asked about the computer still sitting in his officeAndrei: Confirmed no immediate need; will install it in the rack downstairs after fiber installation is completeConclusionComputer will remain in Ryan's office until fiber work is completedInstallation will occur once equipment is ready in the rack downstairsREC Monitoring System and Smoke Detector ReplacementGeorge raised questions about the REC monitoring system configuration and whether smoke detectors had been replaced with temperature-capable units.
+* George: Asked if the REC monitoring system in the extinction monitor room is the same as in the DAQ room for rack protectionRyan: Confirmed yes, but uncertain if units were changed to include temperature monitoringAndrei: Believes the round smoke detectors were replaced; recalls seeing boxes of new detectors downstairsGeorge: Emphasized the need to test the system as wellConclusionSmoke detectors likely replaced in the last couple monthsSystem testing required once confirmedTemperature Detector Green Board ConditionAndrei reported concerns about the physical condition of at least one temperature detector's green board.
+* Andrei: Observed that the green board appears damaged or contaminated with water, minerals, flux, or poor soldering; unsure if it's functionalRyan: Agreed to follow up with Glenn to check if temperature readings are being receivedAndrei: Noted the rack is currently unplugged, so testing cannot be done immediatelyConclusionTemperature monitoring will be checked when the rack is powered back upGlenn will be asked to verify temperature data receptionSTM Rack Protection and ConfigurationGeorge inquired about rack protection plans for the STM team's equipment.
+* George: Asked if Ryan had heard anything from the STM team regarding rack protectionRyan: Has only heard discussions about DAQ paths, not rack protection; doesn't remember if same rack protection was installedGeorge: Believes current setup is temporary and the team should be discussing final rack configuration soonConclusionRyan will ask the STM team about rack protection when they contact him about DAQ mattersGeorge will also follow up with the team from his sideAction itemsAndrei Configure GBN settings properly on the pixel interface board to resolve IP address retention issue Pull fibers for extension monitor installation after control group completes cable work Install computer in the rack downstairs after fiber installation is completeRyan Follow up with Glenn to verify temperature monitoring data reception from the green board sensors Ask the STM team about rack protection and final rack configuration plansGeorge Follow up with the STM team regarding rack protection and final rack configurationJoe and Alex Assist with fiber extension monitor installation when readyTeam Test the REC monitoring system once smoke detector replacement is confirmed Check temperature detector functionality when the rack is powered back upAI can make mistakes. Review for accuracy.Please rate the accuracy of this summary.Edit summaryShareThank you,Zoom Support Teamhttps://support.zoom.usZoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc. | Meeting assets for Ryan Rivera's Personal Meeting Room are ready!Meeting summaryKey takeawaysPixel interface board network issue identified as a device configuration problem with GBN settings, not urgentFiber extension monitor installation planned after control group completes cable workREC monitoring system smoke detectors may have been replaced; temperature monitoring functionality needs verificationTemperature detector green board shows signs of potential damage or contaminationSTM rack protection and final rack configuration status needs clarification from the STM teamDiscussed topicsPixel Interface Board Network Connectivity IssueAndrei provided an update on the pixel interface board dropping over the network. Eric's suggestion helped identify the root cause as a device configuration issue rather than a network problem.
+* Andrei: The board loses its static IP when the network cable is disconnected and doesn't recover when reconnected; this is a GBN configuration issue on the board that needs to be resolvedRyan: Offered Ron's assistance if needed to troubleshoot the IP address problemAndrei: Confirmed it's not super urgent and will investigate himself first; wants to verify software version before attempting fixesConclusionIssue confirmed as device-side software configuration problemAndrei will continue investigating independently unless assistance is neededFiber Extension Monitor InstallationAndrei discussed plans to relocate fibers for the extension monitor, similar to work done with Joe and Alex last year.
+* Andrei: Plans to pull fibers once the control group completes their cable workRyan: Confirmed Joe and Alex should be available to assist with the installationConclusionFiber installation will proceed after control group finishes cable workJoe and Alex will be available to support the installationComputer Equipment InstallationBrief discussion about Andrei's computer currently stored in Ryan's office.
+* Ryan: Asked about the computer still sitting in his officeAndrei: Confirmed no immediate need; will install it in the rack downstairs after fiber installation is completeConclusionComputer will remain in Ryan's office until fiber work is completedInstallation will occur once equipment is ready in the rack downstairsREC Monitoring System and Smoke Detector ReplacementGeorge raised questions about the REC monitoring system configuration and whether smoke detectors had been replaced with temperature-capable units.
+* George: Asked if the REC monitoring system in the extinction monitor room is the same as in the DAQ room for rack protectionRyan: Confirmed yes, but uncertain if units were changed to include temperature monitoringAndrei: Believes the round smoke detectors were replaced; recalls seeing boxes of new detectors downstairsGeorge: Emphasized the need to test the system as wellConclusionSmoke detectors likely replaced in the last couple monthsSystem testing required once confirmedTemperature Detector Green Board ConditionAndrei reported concerns about the physical condition of at least one temperature detector's green board.
+* Andrei: Observed that the green board appears damaged or contaminated with water, minerals, flux, or poor soldering; unsure if it's functionalRyan: Agreed to follow up with Glenn to check if temperature readings are being receivedAndrei: Noted the rack is currently unplugged, so testing cannot be done immediatelyConclusionTemperature monitoring will be checked when the rack is powered back upGlenn will be asked to verify temperature data receptionSTM Rack Protection and ConfigurationGeorge inquired about rack protection plans for the STM team's equipment.
+* George: Asked if Ryan had heard anything from the STM team regarding rack protectionRyan: Has only heard discussions about DAQ paths, not rack protection; doesn't remember if same rack protection was installedGeorge: Believes current setup is temporary and the team should be discussing final rack configuration soonConclusionRyan will ask the STM team about rack protection when they contact him about DAQ mattersGeorge will also follow up with the team from his sideAction itemsAndrei Configure GBN settings properly on the pixel interface board to resolve IP address retention issue Pull fibers for extension monitor installation after control group completes cable work Install computer in the rack downstairs after fiber installation is completeRyan Follow up with Glenn to verify temperature monitoring data reception from the green board sensors Ask the STM team about rack protection and final rack configuration plansGeorge Follow up with the STM team regarding rack protection and final rack configurationJoe and Alex Assist with fiber extension monitor installation when readyTeam Test the REC monitoring system once smoke detector replacement is confirmed Check temperature detector functionality when the rack is powered back upAI can make mistakes. Review for accuracy.Please rate the accuracy of this summary.Edit summaryShareThank you,Zoom Support Teamhttps://support.zoom.usZoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc. |   |   | Please rate the accuracy of this summary. |   |   |   |   |   |   |   |   | Zoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc.
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Meeting assets for Ryan Rivera's Personal Meeting Room are ready!Meeting summaryKey takeawaysPixel interface board network issue identified as a device configuration problem with GBN settings, not urgentFiber extension monitor installation planned after control group completes cable workREC monitoring system smoke detectors may have been replaced; temperature monitoring functionality needs verificationTemperature detector green board shows signs of potential damage or contaminationSTM rack protection and final rack configuration status needs clarification from the STM teamDiscussed topicsPixel Interface Board Network Connectivity IssueAndrei provided an update on the pixel interface board dropping over the network. Eric's suggestion helped identify the root cause as a device configuration issue rather than a network problem.
+* Andrei: The board loses its static IP when the network cable is disconnected and doesn't recover when reconnected; this is a GBN configuration issue on the board that needs to be resolvedRyan: Offered Ron's assistance if needed to troubleshoot the IP address problemAndrei: Confirmed it's not super urgent and will investigate himself first; wants to verify software version before attempting fixesConclusionIssue confirmed as device-side software configuration problemAndrei will continue investigating independently unless assistance is neededFiber Extension Monitor InstallationAndrei discussed plans to relocate fibers for the extension monitor, similar to work done with Joe and Alex last year.
+* Andrei: Plans to pull fibers once the control group completes their cable workRyan: Confirmed Joe and Alex should be available to assist with the installationConclusionFiber installation will proceed after control group finishes cable workJoe and Alex will be available to support the installationComputer Equipment InstallationBrief discussion about Andrei's computer currently stored in Ryan's office.
+* Ryan: Asked about the computer still sitting in his officeAndrei: Confirmed no immediate need; will install it in the rack downstairs after fiber installation is completeConclusionComputer will remain in Ryan's office until fiber work is completedInstallation will occur once equipment is ready in the rack downstairsREC Monitoring System and Smoke Detector ReplacementGeorge raised questions about the REC monitoring system configuration and whether smoke detectors had been replaced with temperature-capable units.
+* George: Asked if the REC monitoring system in the extinction monitor room is the same as in the DAQ room for rack protectionRyan: Confirmed yes, but uncertain if units were changed to include temperature monitoringAndrei: Believes the round smoke detectors were replaced; recalls seeing boxes of new detectors downstairsGeorge: Emphasized the need to test the system as wellConclusionSmoke detectors likely replaced in the last couple monthsSystem testing required once confirmedTemperature Detector Green Board ConditionAndrei reported concerns about the physical condition of at least one temperature detector's green board.
+* Andrei: Observed that the green board appears damaged or contaminated with water, minerals, flux, or poor soldering; unsure if it's functionalRyan: Agreed to follow up with Glenn to check if temperature readings are being receivedAndrei: Noted the rack is currently unplugged, so testing cannot be done immediatelyConclusionTemperature monitoring will be checked when the rack is powered back upGlenn will be asked to verify temperature data receptionSTM Rack Protection and ConfigurationGeorge inquired about rack protection plans for the STM team's equipment.
+* George: Asked if Ryan had heard anything from the STM team regarding rack protectionRyan: Has only heard discussions about DAQ paths, not rack protection; doesn't remember if same rack protection was installedGeorge: Believes current setup is temporary and the team should be discussing final rack configuration soonConclusionRyan will ask the STM team about rack protection when they contact him about DAQ mattersGeorge will also follow up with the team from his sideAction itemsAndrei Configure GBN settings properly on the pixel interface board to resolve IP address retention issue Pull fibers for extension monitor installation after control group completes cable work Install computer in the rack downstairs after fiber installation is completeRyan Follow up with Glenn to verify temperature monitoring data reception from the green board sensors Ask the STM team about rack protection and final rack configuration plansGeorge Follow up with the STM team regarding rack protection and final rack configurationJoe and Alex Assist with fiber extension monitor installation when readyTeam Test the REC monitoring system once smoke detector replacement is confirmed Check temperature detector functionality when the rack is powered back upAI can make mistakes. Review for accuracy.Please rate the accuracy of this summary.Edit summaryShareThank you,Zoom Support Teamhttps://support.zoom.usZoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc. |   |   | Please rate the accuracy of this summary. |   |   |   |   |   |   |   |   | Zoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc.
+ 
+ 
+Please rate the accuracy of this summary. |  
+ 
+  |   |   |   |   |  
+Zoom.com55 Almaden BlvdSan Jose, CA 95113+1.888.799.9666© 2026 Zoom Communications, Inc.
+
+</div></div>________________________________________
+From: Zoom <no-reply@zoom.us>
+Sent: Tuesday, March 10, 2026 9:10 AM
+To: Ryan Rivera <rrivera@fnal.gov>
+Subject: Meeting assets for Ryan Rivera's Personal Meeting Room are ready!
+ 
+ 
+Meeting assets for Ryan Rivera's Personal Meeting Room are ready!
+Meeting summary
+Key takeaways
+Pixel interface board network issue identified as a device configuration problem with GBN settings, not urgent
+Fiber extension monitor installation planned after control group completes cable work
+REC monitoring system smoke detectors may have been replaced; temperature monitoring functionality needs verification
+Temperature detector green board shows signs of potential damage or contamination
+STM rack protection and final rack configuration status needs clarification from the STM team
+Discussed topics
+Pixel Interface Board Network Connectivity Issue
+Andrei provided an update on the pixel interface board dropping over the network. Eric's suggestion helped identify the root cause as a device configuration issue rather than a network problem.
+
+* 
+Andrei: The board loses its static IP when the network cable is disconnected and doesn't recover when reconnected; this is a GBN configuration issue on the board that needs to be resolved
+Ryan: Offered Ron's assistance if needed to troubleshoot the IP address problem
+Andrei: Confirmed it's not super urgent and will investigate himself first; wants to verify software version before attempting fixes
+Conclusion
+Issue confirmed as device-side software configuration problem
+Andrei will continue investigating independently unless assistance is needed
+Fiber Extension Monitor Installation
+Andrei discussed plans to relocate fibers for the extension monitor, similar to work done with Joe and Alex last year.
+
+* 
+Andrei: Plans to pull fibers once the control group completes their cable work
+Ryan: Confirmed Joe and Alex should be available to assist with the installation
+Conclusion
+Fiber installation will proceed after control group finishes cable work
+Joe and Alex will be available to support the installation
+Computer Equipment Installation
+Brief discussion about Andrei's computer currently stored in Ryan's office.
+
+* 
+Ryan: Asked about the computer still sitting in his office
+Andrei: Confirmed no immediate need; will install it in the rack downstairs after fiber installation is complete
+Conclusion
+Computer will remain in Ryan's office until fiber work is completed
+Installation will occur once equipment is ready in the rack downstairs
+REC Monitoring System and Smoke Detector Replacement
+George raised questions about the REC monitoring system configuration and whether smoke detectors had been replaced with temperature-capable units.
+
+* 
+George: Asked if the REC monitoring system in the extinction monitor room is the same as in the DAQ room for rack protection
+Ryan: Confirmed yes, but uncertain if units were changed to include temperature monitoring
+Andrei: Believes the round smoke detectors were replaced; recalls seeing boxes of new detectors downstairs
+George: Emphasized the need to test the system as well
+Conclusion
+Smoke detectors likely replaced in the last couple months
+System testing required once confirmed
+Temperature Detector Green Board Condition
+Andrei reported concerns about the physical condition of at least one temperature detector's green board.
+
+* 
+Andrei: Observed that the green board appears damaged or contaminated with water, minerals, flux, or poor soldering; unsure if it's functional
+Ryan: Agreed to follow up with Glenn to check if temperature readings are being received
+Andrei: Noted the rack is currently unplugged, so testing cannot be done immediately
+Conclusion
+Temperature monitoring will be checked when the rack is powered back up
+Glenn will be asked to verify temperature data reception
+STM Rack Protection and Configuration
+George inquired about rack protection plans for the STM team's equipment.
+
+* 
+George: Asked if Ryan had heard anything from the STM team regarding rack protection
+Ryan: Has only heard discussions about DAQ paths, not rack protection; doesn't remember if same rack protection was installed
+George: Believes current setup is temporary and the team should be discussing final rack configuration soon
+Conclusion
+Ryan will ask the STM team about rack protection when they contact him about DAQ matters
+George will also follow up with the team from his side
+Action items
+Andrei
+ Configure GBN settings properly on the pixel interface board to resolve IP address retention issue
+ Pull fibers for extension monitor installation after control group completes cable work
+ Install computer in the rack downstairs after fiber installation is complete
+Ryan
+ Follow up with Glenn to verify temperature monitoring data reception from the green board sensors
+ Ask the STM team about rack protection and final rack configuration plans
+George
+ Follow up with the STM team regarding rack protection and final rack configuration
+Joe and Alex
+ Assist with fiber extension monitor installation when ready
+Team
+ Test the REC monitoring system once smoke detector replacement is confirmed
+ Check temperature detector functionality when the rack is powered back up
+AI can make mistakes. Review for accuracy.
+Please rate the accuracy of this summary.
+ 
+ 
+[Edit summary](https://urldefense.proofpoint.com/v2/url?u=https-3A__zoom.us_launch_csd-3Forigin-3Dhttps-253A-252F-252Ffnal.zoom.us-252Fuser-252Fmeeting-252Fsummary-253FmeetingId-253DIDfmyB-25252BjTuGO8CCoJsxv8w-25253D-25253D-2526summaryId-253Dmss-5FiTsOe-2D85SwCeZzOBZLzpGA-2526fileId-253DOG9QKAMGQy-2D8hRFXKjcOvg-26option-3DIDfmyB-252BjTuGO8CCoJsxv8w-253D-253D&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=QfbXRyOEfTASbphLfrXjRPU3C7qBBMeYBS68h5GGO9E&e=)
+[Share](https://urldefense.proofpoint.com/v2/url?u=https-3A__zoom.us_launch_csd-3Forigin-3Dhttps-253A-252F-252Ffnal.zoom.us-252Fuser-252Fmeeting-252Fsummary-253FmeetingId-253DIDfmyB-25252BjTuGO8CCoJsxv8w-25253D-25253D-2526summaryId-253Dmss-5FiTsOe-2D85SwCeZzOBZLzpGA-2526openDialog-253Dtrue-26option-3DIDfmyB-252BjTuGO8CCoJsxv8w-253D-253D&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=otdSjSt20lcWqEF_F89w-Rf5iRTEo2ymsAIl7ZGZ0Ks&e=)
+Thank you,
+Zoom Support Team
+[https://support.zoom.us](https://urldefense.proofpoint.com/v2/url?u=https-3A__support.zoom.us&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=yggpE1KR5dGeLsulnKCaCCAan4ulBhR5ODl6BJxg9yQ&e=)
+ 
+ 
+ 
+ 
+ 
+ 
+[Zoom.com](https://urldefense.proofpoint.com/v2/url?u=https-3A__zoom.com&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=SlQVf7jcAEBcMExXK89j9JSrSutZ7juX_ngZ-3Y01CE&e=)
+[55 Almaden Blvd](https://urldefense.proofpoint.com/v2/url?u=https-3A__www.google.com_maps_place_55-2BAlmaden-2BBlvd-2C-2BSan-2BJose-2C-2BCA-2B95113_-4037.3328541-2C-2D121.897097-2C17z_data-3D-213m1-214b1-214m5-213m4-211s0x808fcca40adf3cb7-3A0x5a2d33d3593e0a33-218m2-213d37.3328541-214d-2D121.8949083&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=9VXihj6PCFpHn4TAFj70DFKFwzN0F6QP2GCfwTZIebU&e=)
+
+[San Jose, CA 95113](https://urldefense.proofpoint.com/v2/url?u=https-3A__www.google.com_maps_place_55-2BAlmaden-2BBlvd-2C-2BSan-2BJose-2C-2BCA-2B95113_-4037.3328541-2C-2D121.897097-2C17z_data-3D-213m1-214b1-214m5-213m4-211s0x808fcca40adf3cb7-3A0x5a2d33d3593e0a33-218m2-213d37.3328541-214d-2D121.8949083&d=DwMFAw&c=gRgGjJ3BkIsb5y6s49QqsA&r=nYMzj9EC_pAdEjvbP65mGWYGWqjCvWe2fpl_pnXAGT0&m=SoWeUv-DQMyFUUZ2wfPo3I06J9qgnvB80Us1ohWqQ7t5ezYk48PEuAmqOR1E2pjH&s=9VXihj6PCFpHn4TAFj70DFKFwzN0F6QP2GCfwTZIebU&e=)
+[+1.888.799.9666](tel:1-888-799-9666)
+© 2026 Zoom Communications, Inc.
